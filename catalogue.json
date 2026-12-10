@@ -3192,7 +3192,7 @@
   "title": "The Cycle",
   "meta": "2026 · Jordan Downey · US",
   "blurb": "A forensic anthropologist (Deborah Ann Woll) is called to consult on three strange deaths in a Pacific Northwest town. One of the dead is the father who abandoned her as a child.",
-  "src": "Outlaw Vern",
+  "src": "Outlaw Vern; Ken and Robin Consume Media · 2026-12-08",
   "genre": "Horror"
  },
  {
@@ -3203,6 +3203,16 @@
   "meta": "2026 · Padraic McKinley · US",
   "blurb": "During the Depression, a convict father (Ethan Hawke) can win his release by leading a six-day trek through the woods for the camp warden (Russell Crowe), carrying gold smuggled out of a mine.",
   "src": "Outlaw Vern",
+  "genre": "Thriller & Crime"
+ },
+ {
+  "id": "film-the-further-mis-adventures-of-cliff-booth",
+  "medium": "Film",
+  "verdict": "Recommended",
+  "title": "The Further Mis-Adventures of Cliff Booth",
+  "meta": "2026 · David Fincher · US",
+  "blurb": "In 1977 Hollywood, a high-powered agent (Elizabeth Debicki) for an impulsive TV star (Scott Caan) brings in sometime fixer Cliff Booth (Brad Pitt) to solve a problem. Sequel to Once Upon a Time in Hollywood.",
+  "src": "Ken and Robin Consume Media · 2026-12-08",
   "genre": "Thriller & Crime"
  }
 ]
