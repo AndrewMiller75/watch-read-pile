@@ -3102,7 +3102,7 @@
   "meta": "2026 · Zach Cregger · US",
   "genre": "Horror",
   "blurb": "On the night of the Umbrella outbreak, a medical courier (Austin Abrams) drives a delivery through the snow towards Raccoon City General, hits a woman on a mountain road, and — decently, disastrously — belts her into his passenger seat to get her to help. Cregger’s reboot escalates from zombies into tentacles and worse while holding what Vern calls a perfect Evil Dead II tone: constant laughs from the hero’s ordinary incompetence, none of them at the horror’s expense. Vern rates it the best of the Resident Evil films.",
-  "src": "Outlaw Vern; Ken and Robin Consume Media · 2026-10-20"
+  "src": "Outlaw Vern; Ken and Robin Consume Media · 2026-10-20; Matthew Yglesias (Slow Boring) · 2026-12-30"
  },
  {
   "id": "film-barbarian",
@@ -3212,7 +3212,7 @@
   "title": "The Further Mis-Adventures of Cliff Booth",
   "meta": "2026 · David Fincher · US",
   "blurb": "In 1977 Hollywood, a high-powered agent (Elizabeth Debicki) for an impulsive TV star (Scott Caan) brings in sometime fixer Cliff Booth (Brad Pitt) to solve a problem. Sequel to Once Upon a Time in Hollywood.",
-  "src": "Ken and Robin Consume Media · 2026-12-08",
+  "src": "Ken and Robin Consume Media · 2026-12-08; Matthew Yglesias (Slow Boring) · 2026-12-30",
   "genre": "Thriller & Crime"
  },
  {
@@ -3264,5 +3264,35 @@
   "blurb": "Francis Crawford of Lymond, accused of treason, returns to Scotland in 1547 to clear his name. First of the six Lymond Chronicles; dense, witty, and slow to explain itself. Give it 100 pages.",
   "src": "Jane Psmith (The Psmiths) · 2026-12-21 · on her own to-read list, not yet read",
   "genre": null
+ },
+ {
+  "id": "film-dune-part-three",
+  "medium": "Film",
+  "verdict": "Recommended",
+  "title": "Dune: Part Three",
+  "meta": "2026 · Denis Villeneuve · US",
+  "blurb": "Seventeen years after Part Two, Paul Atreides (Timothée Chalamet) rules as Emperor while the shapeshifter Scytale (Robert Pattinson) joins a plot to bring him down. Adapts Dune Messiah and closes the trilogy.",
+  "src": "Matthew Yglesias (Slow Boring) · 2026-12-30",
+  "genre": "Sci-Fi & Fantasy"
+ },
+ {
+  "id": "film-the-rip",
+  "medium": "Film",
+  "verdict": "Recommended",
+  "title": "The Rip",
+  "meta": "2026 · Joe Carnahan · US (Netflix)",
+  "blurb": "A Miami police team led by Matt Damon and Ben Affleck finds millions in cartel cash in a run-down house. They have to count it on the spot, and stop trusting one another.",
+  "src": "Matthew Yglesias (Slow Boring) · 2026-12-30",
+  "genre": "Thriller & Crime"
+ },
+ {
+  "id": "film-tuner",
+  "medium": "Film",
+  "verdict": "Recommended",
+  "title": "Tuner",
+  "meta": "2026 · Daniel Roher · US/Canada",
+  "blurb": "A New York piano tuner (Leo Woodall) with painfully acute hearing, apprenticed to an old hand (Dustin Hoffman), finds he can crack safes by ear, and criminals find a use for him.",
+  "src": "Matthew Yglesias (Slow Boring) · 2026-12-30",
+  "genre": "Thriller & Crime"
  }
 ]
